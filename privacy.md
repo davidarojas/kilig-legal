@@ -43,7 +43,7 @@ Everything travels over an encrypted connection. Each account can read only its 
 
 ## Your choices
 
-- **Delete your account.** In Kilig, open Settings and choose Delete account. This removes your account, your partner's profile, your missions, your book and your photos right away. Copies in our automatic database backups expire on their own schedule.
+- **Delete your account.** In Kilig, open Settings and choose Delete account. This removes your account, your partner's profile, your missions, your book and your photos right away. We back up our database every day and keep each backup for 7 days, so a copy can stay in those backups for up to 7 days. Photos are not part of these backups.
 - **Get a copy or ask a question.** Write to support@getkilig.app and we'll send you a copy of your data or answer your question.
 - **If you're the partner.** You never signed up, so someone you know may have saved details about you. Write to support@getkilig.app with the first name that was saved and the account holder's email if you know it, and we'll help remove it.
 - **Reminders.** You can turn any reminder off in Kilig's Settings, or in your phone's settings.
